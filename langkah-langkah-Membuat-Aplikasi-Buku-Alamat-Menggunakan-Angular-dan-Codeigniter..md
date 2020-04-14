@@ -4,11 +4,18 @@ Kenapa memakai angular? Karena angular adalah framework berbasis NodeJS untuk me
 Setelah praktikum sebelumnya kita sudah belajar bagaimana instalasi angular, jadi kita langsung saja melaju ke langkah pertama
 
 ### Membuat project baru
-Membuat project baru melalui cmd dengan perintah ‘ng new buku-alamat’, kemudian akan ada perintah lanjutannya `Would you like to add Angular routing? (y/N)` lalu pilih y dan untuk perintah `Which stylesheet format would you like to use?` pilih css
+Membuat project baru melalui cmd dengan perintah 
+```
+ng new buku-alamat
+```
+kemudian akan ada perintah lanjutannya `Would you like to add Angular routing? (y/N)` lalu pilih y dan untuk perintah `Which stylesheet format would you like to use?` pilih css
 
 <img width="822" alt="1" src="https://user-images.githubusercontent.com/62320260/79224423-3ef1b700-7e85-11ea-8809-628e86eb4bec.PNG">
 
-Jika sudah, maka akan terbentuk sebuah folder baru bernama buku-alamat, kemudian masuk ke folder tersebut melalui cmd kemudian jalankan project angularnya dengan perintah `ng serve`
+Jika sudah, maka akan terbentuk sebuah folder baru bernama buku-alamat, kemudian masuk ke folder tersebut melalui cmd kemudian jalankan project angularnya dengan perintah
+```
+ng serve
+```
 <img width="819" alt="2" src="https://user-images.githubusercontent.com/62320260/79224149-d6a2d580-7e84-11ea-9c17-fc8bd2aa46ba.PNG">
 
 Di bagian akan tertulis localhost:4200, buka localhost tersebut di browser anda, jika berhasil maka anda akan dibawa ke halaman dasar project angular anda.
@@ -17,14 +24,18 @@ Di bagian akan tertulis localhost:4200, buka localhost tersebut di browser anda,
 Kemudian langkah selanjutnya adalah memasang template, Pada poject kali ini kita akan menggunakan Material Desain sebagai framework UI. Material Desain (MD) merupakan framework UI yang dibangun oleh Google. Sebelum memasangnya, keluar dulu dari ng serve jika anda masih menjalankan project angular anda dengan cara ctrl+c kemudian pilih y.
 
 Jika sudah pastikan anda berada dalam folder project anda di cmd. Kemudian tuliskan perintah 
-`ng add @angular/material`
+```
+ng add @angular/material
+```
 
 <img width="811" alt="3" src="https://user-images.githubusercontent.com/62320260/79224163-db678980-7e84-11ea-86bf-6141c5df8ed4.PNG">
 
 Disana akan ada 4 pilihan macam tema yang dapat digunakan, pilih tema yang sesuai dengan jatidiri anda
 
 Kemudian kita akan menerapkan template pada aplikasi, buka text editor kesayangan anda lalu buka file app.module.ts dan import modul maerial desain seperti pada kode program berikut:
-`import {MatToolbarModule} from '@angular/material/toolbar'; // toolbar`
+```
+import {MatToolbarModule} from '@angular/material/toolbar'; // toolbar
+```
 <img width="926" alt="5" src="https://user-images.githubusercontent.com/62320260/79224173-defb1080-7e84-11ea-9155-a73cdabe3ec2.PNG">
 
 Modul Toolbar sudah dimasukkan. Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
@@ -188,5 +199,204 @@ Kemudian hasil dari list tersebut adalah seperti ini, amat ciamik!
 Aplikasi ini menggunakan MatDialog untuk menambahkan data baru. Tampilan dialog yang akan kita buat adalah seperti pada gambar berikut, sangatlah memukau
 
 <img width="952" alt="dialog alamat" src="https://user-images.githubusercontent.com/62320260/79236640-69e50680-7e97-11ea-86b2-adabcedff0f8.PNG">
+
+Untuk menambahkan dialog ikuti langkah berikut:
+
+Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
+```
+import {MatDialogModule} from '@angular/material/dialog';
+ import {MatFormFieldModule} from '@angular/material/form-field';
+ import {MatInputModule} from '@angular/material/input';
+ ...
+ @NgModule({
+  ...
+  imports: [
+    ...
+    MatDialogModule,
+    MatFormFieldModule,
+    MatInputModule,
+    ...
+  ],
+ ...
+ })
+```
+Membuat Component baru untuk membuat desain dialog melalui cmd,tuliskan perintah berikut.
+```
+ng generate component tambah-alamat
+```
+
+<img width="825" alt="15" src="https://user-images.githubusercontent.com/62320260/79224219-ec17ff80-7e84-11ea-8f60-0719668d142a.PNG">
+
+nah, jika sudah seperti itu maka akan membuat folder baru pada project, kemudian buka file app.module.ts maka otomatis akan tertambah kode seperti
+``` 
+import { TambahAlamatComponent } from './tambah-alamat/tambah-alamat.component';
+ @NgModule({
+  declarations: [
+    AppComponent,
+    TambahAlamatComponent
+  ],
+  ...
+ })
+```
+hasilnya akan seprti dibawah ini, untuk {detailalamatcomponent} anggap saja belum ada 
+
+<img width="708" alt="16" src="https://user-images.githubusercontent.com/62320260/79224306-0e118200-7e85-11ea-9c8c-779ac062e8eb.PNG">
+
+kemudian tambahkan pada bagian atribut EntryComponents yang ada pada app.module.ts, jangan sampai tertukar dengan atribut lain
+```
+@NgModule({
+ ...
+ entryComponents:[
+    TambahAlamatComponent
+  ]
+  ...
+  })
+```
+sekali lagi, untuk {detailalamatcomponent} anggap saja belum ada 
+
+<img width="658" alt="17" src="https://user-images.githubusercontent.com/62320260/79224328-18cc1700-7e85-11ea-9acb-ce8a75ec2f21.PNG">
+
+Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
+```
+<h3 mat-dialog-title>Tambah Alamat Baru</h3>
+<div mat-dialog-content>
+    <mat-form-field style="width: 100%;">
+        <mat-label>Nama</mat-label>
+        <input matInput >
+    </mat-form-field>
+
+    <mat-form-field style="width: 100%;">
+        <mat-label>Alamat</mat-label>
+        <input matInput >
+    </mat-form-field>
+
+    <mat-form-field style="width: 100%;">
+        <mat-label>Kota</mat-label>
+        <input matInput >
+    </mat-form-field>
+
+    <mat-form-field style="width: 100%;">
+        <mat-label>Propinsi</mat-label>
+        <input matInput >
+    </mat-form-field>
+
+    <mat-form-field style="width: 100%;">
+        <mat-label>Kode Pos</mat-label>
+        <input matInput >
+    </mat-form-field>
+
+    <mat-form-field style="width: 100%;">
+        <mat-label>Nomer HP</mat-label>
+        <input matInput >
+    </mat-form-field>
+
+    <mat-form-field style="width: 100%;">
+        <mat-label>Email</mat-label>
+        <input matInput >
+    </mat-form-field>
+</div>
+<mat-dialog-actions>
+    <span class="spacer"></span>
+    <button mat-button mat-dialog-close>Batal</button>    
+    <button mat-raised-button color="primary" [mat-dialog-close]="true">Simpan</button>
+  </mat-dialog-actions>
+```
+perhatikan dalam menambahkan kode, kemarin dialog yang keluar amburadul dan setelah diteliti ternyata ada kesalahan dalam penulisan bagian `[mat-dialog-close]="true"` penulisan yang benar seperti dibawah ini
+
+<img width="714" alt="18" src="https://user-images.githubusercontent.com/62320260/79224330-19fd4400-7e85-11ea-8bc2-005ac1c0ebeb.PNG">
+
+Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts. Perintah dibawah ini berguna untuk memanggil halaman TambahAlamatComponent yang ditampilkan dalam dialog.
+
+```
+ import { Component } from '@angular/core';
+ //import modul dialog
+ import {MatDialog, MatDialogRef, MAT_DIALOG_DATA} from '@angular/material/dialog';
+ //import halaman dialog yang sudah dibuat pada tahap sebelumnya
+import {TambahAlamatComponent} from './tambah-alamat/tambah-alamat.component';
+@Component({
+  selector: 'app-root',
+  templateUrl: './app.component.html',
+  styleUrls: ['./app.component.css']
+})
+export class AppComponent {
+  constructor(
+  public dialog:MatDialog //menambahkan variabel dialog
+  ){}
+  //fungsi untuk menampilkan dialog penambahan alamat baru
+  buatAlamat()
+  {
+		const dialogRef = this.dialog.open(TambahAlamatComponent, {
+			width: '450px',      
+		});
+		dialogRef.afterClosed().subscribe(result => {
+			console.log('Dialog ditutup');     
+		});
+  	}
+}
+```
+perhatikan sususan kode agar tidak keliru dan menjadi error
+
+<img width="710" alt="19" src="https://user-images.githubusercontent.com/62320260/79224337-1d90cb00-7e85-11ea-9d2d-6f2ac3872799.PNG">
+
+Kemudian menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini, sesuaikan dengan kode berikut:
+```
+<mat-toolbar color="primary">
+  <span>
+    Aplikasi Buku Alamat
+  </span>
+  <span class="spacer"></span>
+  <button mat-button (click)="buatAlamat()">Tambah Alamat</button>
+</mat-toolbar>
+``` 
+penambahannya ada di `(click)="tambahAlamat()"` untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT ditekan.
+jika berhasil maka akan keluar kotak dialog seperti ini
+
+<img width="952" alt="dialog alamat" src="https://user-images.githubusercontent.com/62320260/79236640-69e50680-7e97-11ea-86b2-adabcedff0f8.PNG">
+
+### Dialog Detail Alamat
+Dialog detail alamat digunakan untuk menampilkan data alamat secara detail. Proses untuk membuat dialog detail alamat ini sama seperti saat membuat dialog tambah alamat. Perbedaannya hanyalah pada kode HTML pada dialog yang dibuat. Ikuti langkah berikut:
+```
+ ng generate component detail-alamat
+```
+<img width="848" alt="21" src="https://user-images.githubusercontent.com/62320260/79224359-25506f80-7e85-11ea-8db4-948614763b8e.PNG">
+
+Tambahkan kode HTML berikut ini pada detail-alamat.component.html:
+```
+<h3 mat-dialog-title>Haryanto Effendi</h3>
+<div mat-dialog-content>
+<mat-list>
+    <h3 matSubheader>Detail Alamat</h3>
+    <mat-list-item>
+        <mat-icon matListIcon>call</mat-icon>
+        <h3 mat-line>087730300127</h3>
+        <mat-divider></mat-divider>
+    </mat-list-item>
+    <mat-list-item>
+        <mat-icon matListIcon>email</mat-icon>
+        <h3 mat-line>email@domain.com</h3>
+        <mat-divider></mat-divider>
+    </mat-list-item>
+    <mat-list-item>
+        <mat-icon matListIcon>place</mat-icon>
+        <h3 mat-line>Jl. Gaza no 34</h3>
+        <p mat-line>Kota Yogyakarta</p>
+        <p mat-line>Daerah Istimewa Yogyakarta</p>
+        <mat-divider></mat-divider>
+    </mat-list-item>
+</mat-list>
+</div>
+<mat-dialog-actions>
+    <span class="spacer"></span>
+    <button mat-button mat-dialog-close>Tutup</button>
+  </mat-dialog-actions>
+```
+dikarenakan saya tidak mengenal Haryanto Effendi, maka saya melakukan sedikit perubahan kode menjadi seperti ini
+
+<img width="712" alt="22" src="https://user-images.githubusercontent.com/62320260/79224380-2da8aa80-7e85-11ea-993f-b2ff10b4cf5a.PNG">
+
+
+
+
+
 
 
