@@ -1,6 +1,11 @@
 Hallo Gallang disini, dan ini adalah langkah-langkah Membuat Aplikasi Buku Alamat Menggunakan Angular dan Codeigniter. Aplikasi yang kita buat kali ini memiliki beberapa fungsi dasar yang biasa dikenal dengan istilah CRUD (create, read, update, delete) sebuah data. Aplikasi Buku Tamu tersimpan dalam perangkat lokal dan dijalankan melalui aplikasi browser yang tersedia (Chrome, Mozila, Safari). Aplikasi tersebut akan berkomunikasi dengan data yang tersedia pada server melalui aplikasi PHP. 
 
 Kenapa memakai angular? Karena angular adalah framework berbasis NodeJS untuk membangun sistem berorientasi klien yang dibuat oleh Google. Aplikasi yang dibuat menggunakan angular dapat di deploy ke berbagai macam perangkat (cross platform). selebihnya bisa cari sendiri, buka google.
+
+Daftar Isi
+
+[Membuat Project Baru](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#membuat-project-baru)
+
 Setelah praktikum sebelumnya kita sudah belajar bagaimana instalasi angular, jadi kita langsung saja melaju ke langkah pertama
 
 ### Membuat project baru
