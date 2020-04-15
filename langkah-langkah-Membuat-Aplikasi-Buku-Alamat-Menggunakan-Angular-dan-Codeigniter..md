@@ -1250,7 +1250,7 @@ hasil dari localhost/buku-alamat
 
 ### Unggah ke Repository Github
 
-Jika aplikasi sudah berhasil melakukan fungsi CRUD dan sudah di distribusikan ke website, maka langkah selanjutnya adalah mengunggah ke github dengan membuat repository baru, jika sudah push file-file buku-alamat melalui gitbash seperti praktikum yang lalu.Di halaman awal repository baru akan ada perintah-perintah untuk mempush
+Jika aplikasi sudah berhasil melakukan fungsi CRUD dan sudah di distribusikan ke website, maka langkah selanjutnya adalah mengunggah ke github dengan membuat repository baru, jika sudah membuat repository baru, kemudian push file-file buku-alamat melalui gitbash seperti praktikum yang lalu.Di halaman awal repository baru akan ada perintah-perintah untuk mempush
 
 <img width="949" alt="git" src="https://user-images.githubusercontent.com/62320260/79331060-c81bf300-7f44-11ea-8a28-708c1a502ccf.PNG">
 
