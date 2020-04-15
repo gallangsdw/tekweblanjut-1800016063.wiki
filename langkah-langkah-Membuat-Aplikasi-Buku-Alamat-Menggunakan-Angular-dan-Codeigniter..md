@@ -8,7 +8,7 @@ Kenapa memakai angular? Karena angular adalah framework berbasis NodeJS untuk me
 
 [Memasang template](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Memasang-template)
 
-[Membuat Desain UI, toolbar, Card Daftar Alamat](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Membuat-Desain-UI,-toolbar,-Card-Daftar-Alamat)
+[Membuat Desain UI, toolbar, Card Daftar Alamat](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Membuat-Desain-UI-toolbar-Card-Daftar-Alamat)
 
 [Dialog Penambahan Alamat](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Dialog-Penambahan-Alamat)
 
