@@ -34,6 +34,8 @@ Kenapa memakai angular? Karena angular adalah framework berbasis NodeJS untuk me
 
 [Tentang Penulis](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Tentang-Penulis)
 
+[Unggah ke Repository Github](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Unggah-ke-Repository-Github)
+
 Setelah praktikum sebelumnya kita sudah belajar bagaimana instalasi angular, jadi kita langsung saja melaju ke langkah pertama
 
 ### Membuat project baru
@@ -1245,6 +1247,18 @@ ile-file di atas merupakan file hasil deployment Angular yang dapat dijalankan d
 hasil dari localhost/buku-alamat
 
 <img width="959" alt="local" src="https://user-images.githubusercontent.com/62320260/79325550-8c306000-7f3b-11ea-9908-4b53cc0107ea.PNG">
+
+### Unggah ke Repository Github
+
+Jika aplikasi sudah berhasil melakukan fungsi CRUD dan sudah di distribusikan ke website, maka langkah selanjutnya adalah mengunggah ke github dengan membuat repository baru, jika sudah push file-file buku-alamat melalui gitbash seperti praktikum yang lalu.Di halaman awal repository baru akan ada perintah-perintah untuk mempush
+
+<img width="949" alt="git" src="https://user-images.githubusercontent.com/62320260/79331060-c81bf300-7f44-11ea-8a28-708c1a502ccf.PNG">
+
+berikut proses push melalui gitbash
+
+<img width="732" alt="gitbash" src="https://user-images.githubusercontent.com/62320260/79331065-c94d2000-7f44-11ea-8fdf-3661a281a7b1.PNG">
+
+jika sudah berhasil, maka anda bisa melakukan modifikasi/push langsung ke repository yang baru melalui visual studio code
 
 ### Tentang Penulis
 > Wiki ini ditulis oleh Gallang Sadewa, beberapa langkah yang disertai dengan screenshot ada yang sedikit berbeda karena ada penyesuaian agar tidak terjadi error
