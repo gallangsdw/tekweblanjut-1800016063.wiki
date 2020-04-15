@@ -5,39 +5,20 @@ Kenapa memakai angular? Karena angular adalah framework berbasis NodeJS untuk me
 Daftar Isi
 
 [Membuat Project Baru](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#membuat-project-baru)
-
 [Memasang template](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Memasang-template)
-
-[Membuat Desain UI, toolbar, Card Daftar Alamat](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Membuat Desain UI,-toolbar,-Card-Daftar-Alamat)
-
+[Membuat Desain UI, toolbar, Card Daftar Alamat](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Membuat-Desain-UI,-toolbar,-Card-Daftar-Alamat)
 [Dialog Penambahan Alamat](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Dialog-Penambahan-Alamat)
-
-[Membuat Dialog Konfirmasi Hapus Data](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Membuat Dialog-Konfirmasi-Hapus-Data)
-
+[Membuat Dialog Konfirmasi Hapus Data](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Membuat-Dialog-Konfirmasi-Hapus-Data)
 [Membuat Dialog Edit Data](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Membuat-Dialog-Edit-Data)
-
 [Komunikasi Angular dengan Server](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Komunikasi-Angular-dengan-Server)
-
 [Membuat API menggunakan Codeigniter](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Membuat-API-menggunakan-Codeigniter)
-
 [Menampilkan Data Server](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Menampilkan-Data-Server)
-
 [Menambahkan Data Baru](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Menambahkan-Data-Baru)
-
 [Menampilkan Data](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Menampilkan-Data)
-
-
 [Memperbarui Data](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Memperbarui-Data)
-
-
 [Menghapus Data](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Menghapus-Data)
-
-
 [Mendistribusikan Aplikasi ke Website](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Mendistribusikan-Aplikasi-ke-Website)
-
-
 [Tentang Penulis](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#Tentang-Penulis)
-
 
 Setelah praktikum sebelumnya kita sudah belajar bagaimana instalasi angular, jadi kita langsung saja melaju ke langkah pertama
 
