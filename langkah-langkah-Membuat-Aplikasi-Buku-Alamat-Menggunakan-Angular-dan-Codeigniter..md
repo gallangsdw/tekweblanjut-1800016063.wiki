@@ -2,7 +2,7 @@ Hallo Gallang disini, dan ini adalah langkah-langkah Membuat Aplikasi Buku Alama
 
 Kenapa memakai angular? Karena angular adalah framework berbasis NodeJS untuk membangun sistem berorientasi klien yang dibuat oleh Google. Aplikasi yang dibuat menggunakan angular dapat di deploy ke berbagai macam perangkat (cross platform). selebihnya bisa cari sendiri, buka google.
 
-Daftar Isi
+### Daftar Isi
 
 [Membuat Project Baru](https://github.com/gallangsdw/tekweblanjut-1800016063/wiki/langkah-langkah-Membuat-Aplikasi-Buku-Alamat-Menggunakan-Angular-dan-Codeigniter.#membuat-project-baru)
 
