@@ -1244,7 +1244,7 @@ maka akan terbentuk folder baru pada folder project yang isinya seperti berikut
 
 ile-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
 
-hasil dari localhost/buku-alamat
+hasil dari localhost/buku-alamat, indah sekali bukan?
 
 <img width="959" alt="local" src="https://user-images.githubusercontent.com/62320260/79325550-8c306000-7f3b-11ea-9908-4b53cc0107ea.PNG">
 
